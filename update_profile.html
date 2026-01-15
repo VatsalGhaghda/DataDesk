@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Profile</title>
+    <link rel="stylesheet" href="./login&signup.css">
+    <link rel="stylesheet" href="./update_profile.css">
+</head>
+<body background="mountains-8242910.png">
+    <section id="login-window">
+        <div class="loading-container" id="loadingContainer">
+            <div class="loading-circle"></div>
+        </div>
+        <div id="qwe">
+            <center><h2 style="color: white;">UPDATE PROFILE</h2><br></center>
+            <center>
+            <a href="#" id="triggerFileInput" style="width:145.6px; height:145.6px;display:block; border-radius:50%;" >
+                <div id="img_chng" style="width:145.6px"></div>
+            </a>
+            </center>
+        </div>
+    <br><br>
+    <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">First Name:</p>
+            <input type="text" placeholder="First Name" class="form-username" autocomplete="off" id="f_name" required><br><br>
+
+            <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">Last Name:</p>
+            <input type="text" placeholder="Last Name" class="form-username" autocomplete="off" id="l_name" required><br><br>
+ 
+            <input type="file" class="image" accept=".jpeg, .jpg, .png" style="display: none;" id="fileInput">
+            
+            <button class="login-btn" id="btn">SUBMIT</button>
+    <script type="module" src="update.js"></script>
+    <br>
+    <p class="form-footer"><a href="home.html"><p class="form-footer">Back</p></a></p>
+</section>
+<script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-firestore-compat.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="sweetalert2.all.min.js"></script>
+</body>
+</html>

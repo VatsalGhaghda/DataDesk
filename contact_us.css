@@ -1,0 +1,207 @@
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  Additional styling for the Contact Us section
+  .contact-section {
+    background-color: #121212;
+    /* Dark background */
+    color: #fff;
+    padding: 50px 0px;
+    text-align: center;
+  }
+
+  .contact-section h1 {
+    margin-bottom: 20px;
+    color: #64b5f6;
+    /* Accent color */
+  }
+  .contact-form {
+    background-color: rgba(0, 0, 0, 0.499);
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 3rem;
+    padding-right: 2rem;
+    border-radius: 30px;
+    animation: slideInDown 1s ease;
+    /* Slide in animation */
+  }
+  .contact-form input, .contact-form textarea {
+    width: 96%;
+    padding: 0px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #00000095;
+    color: #ffffff;
+    outline: none;
+    padding-top: 16px;
+    padding-right: 0px;
+    padding-bottom: 15px;
+    padding-left: 10px;
+}
+
+  .contact-form input::placeholder,
+  .contact-form textarea::placeholder {
+    color: #ffffff80;
+  }
+  form {
+    display: block;
+    margin-left: 0px;
+    margin-right: 50px;
+}
+
+  /* Send Message Button */
+  .contact-form button {
+    margin-left: 237px;
+    background-color: #42a5f5;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .contact-form button:hover {
+    background-color: #1e88e5;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .contact-form button:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: none;
+  }
+
+  /* Prevent resizing of the textarea */
+  .contact-form textarea {
+    resize: none;
+  }
+
+  /* Additional styling for the contact info */
+  .contact-info {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: slideInUp 1s ease;
+    /* Slide in animation */
+  }
+
+  .contact-info-item {
+    flex: 1;
+    margin: 20px;
+    padding: 20px;
+    background-color: #212121;
+    /* Dark background */
+    border-radius: 25px;
+    text-align: center;
+  }
+
+  .contact-info-item h3 {
+    color: #64b5f6;
+    /* Accent color */
+    margin-bottom: 10px;
+  }
+
+  .contact-info-item p {
+    color: #ccc;
+    /* Text color */
+  }
+
+  /* Styling for icons */
+  .contact-info-item i {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #64b5f6;
+  }
+  
+  /* Keyframe animations */
+  @keyframes slideInDown {
+    0% {
+      transform: translateY(-50px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideInUp {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  /* Smaller devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+  .contact-form {
+    max-width: 500px;
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+  .contact-form {
+    max-width: 600px;
+  }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+  .contact-form {
+    max-width: 700px;
+  }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  .contact-form {
+    max-width: 600px;
+  }
+}
+
+#preview_panel {
+  display: none;
+  height: 200px;
+  max-width: 600px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  margin: 20px auto;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #333;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+#preview_panel h4 {
+  font-size: 22px;
+  margin-top: -8px;
+  color: #555;
+  text-align: center;
+}
+
+#preview_panel p {
+  margin: 8px 0;
+  height: auto;
+  line-height: 1.4;
+}
+
+#preview_panel p#feedback_text {
+  white-space: pre-line; /* Preserve line breaks */
+  word-wrap: break-word; /* Break words if they exceed the width */
+}

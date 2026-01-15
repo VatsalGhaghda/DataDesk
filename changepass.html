@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Password</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="login&signup.css">
+
+</head>
+
+<body background="./forest-5855196_1280.jpg">
+
+    <img src="logobg.png" width="200px" height="200px" align="right">
+
+    <section id="login-window">
+        <h1 style="color: #ffffff;">Change Password</h1><br>
+
+        <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">ENTER YOUR CURRENT PASSWORD:</p>
+        <input type="password" id="current_password" placeholder="Enter Your Current Password" class="form-password" autocomplete="off" required><br><br>
+
+        <a href="#" id="showpass3"><i class="bi bi-eye"></i></a>
+        <a href="#" id="hidepass3"><i class="bi bi-eye-slash"></i></a>
+
+        <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">ENTER YOUR NEW PASSWORD:</p>
+        <input type="password" id="new_password" placeholder="Enter Your New Password" class="form-password" autocomplete="off" required><br>
+        
+        <a href="#" id="showpass4"><i class="bi bi-eye"></i></a>
+        <a href="#" id="hidepass4"><i class="bi bi-eye-slash"></i></a>
+
+        <button class="login-btn" id="changepass_btn">Submit</button>
+        <button class="login-btn" id="back_home">Back to Home</button>
+    </section>
+
+    <script src="./changepass.js" defer type="module" ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="sweetalert2.all.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+        .loading-container {
+            display: none;
+            justify-content: center;
+            align-items: center;
+            height: 155px;
+            width: 155px;
+            top: 75px;
+            position: absolute;
+        }
+        
+        .loading-circle {
+            border-radius: 50%;
+            border: 5px solid #ccc; 
+            border-top: 4px solid #3498db; 
+            width: 150px;
+            height: 150px;
+            animation: spin 1s linear infinite;
+            position: absolute;
+            top: 0;
+            left: 135px;
+            bottom: 10px;
+            transform-origin: center center;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }

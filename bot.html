@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DATADESK</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:" rel="stylesheet">
+
+  <link href="home.css" rel="stylesheet">
+  <link href="nav.css" rel="stylesheet">
+  <link href="profile.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+
+    
+</head>
+<body background="./laptop-1478822.jpg">
+    <ul class="nav_list">
+
+        <li>
+            <a href="#" id="myLink" class="li_a_1">
+              <div class="userDetails"></div>
+            </a>
+
+            <!-- Dropdown menu added below userDetails link -->
+            <ul class="dropdown_menu" id="dropdownMenu">
+                <li>
+                    <a href="#" id="profileButton">
+                        <i class="bi bi-person custom-icon"></i>
+                        <b><p id="p_iconUP">Update Profile</b></p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" id="delButton">
+                        <i class="bi bi-person-dash custom-icon"></i>
+                        <b><p id="p_iconDP">Delete Profile</b></p>
+                    </a>
+                </li>
+                <li>
+                  <a href="#" id="passButton">
+                      <i class="bi bi-person-gear custom-icon2" id="icon"></i>
+                      <b><p id="p_iconCP">Change Password</b></p>
+                  </a>
+                </li>
+                <li>
+                    <a href="#" id="myButton">
+                        <i class="bi bi-box-arrow-right custom-icon1" id="icon"></i>
+                        <b><p id="p_iconLO">Logout</b></p>
+                    </a>
+                </li>
+            </ul>
+            <!-- End of dropdown menu -->
+            <a href="./login.html" id="myLinkLoggedOut" class="li_a all_a" style="display:none">
+              Login/SignUp
+            </a>
+          </li>
+      <li id="newsListItem" class="li_hover"><a href="news.html" class="li_a all_a">News</a></li>
+      <li id="newsListItem1" class="li_hover"><a href="./contact_us.html" class="li_a all_a">Contact us</a></li>
+      <li id="newsListItem2" class="li_hover"><a href="./about.html"class="li_a all_a">About</a></li>
+      <li id="newsListItem3" class="li_hover"><a href="./home.html"class="li_a all_a">Home</a></li>
+      <h5>Datadesk</h5>
+    </ul>
+
+
+  <section id="hero" class="d-flex align-items-center" style="display: none;">
+      <a href="#" class="btn-get-started scrollto all_a" id="tryDataDesk" style="display:none">Try DATADESK</a>
+      <a href="login.html" class="btn-get-started scrollto all_a" id="loginSignUp">Login/SignUp</a>
+  </section>
+
+  <script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-firestore-compat.js"></script>
+    
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="sweetalert2.all.min.js"></script>
+
+  <script src="login&signup.js"></script>
+  <script src="./main.js" defer type="module"></script>
+  <script src="./email_login.js" defer type="module"></script>
+
+  <script>
+    // JavaScript to handle the dropdown menu on click
+    document.getElementById("myLink").addEventListener("click", function() {
+      var dropdownMenu = document.getElementById("dropdownMenu");
+      dropdownMenu.style.display = (dropdownMenu.style.display === "block") ? "none" : "block";
+
+      // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem");
+    newsLink.classList.toggle("l_news");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem1");
+    newsLink.classList.toggle("l_news1");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem2");
+    newsLink.classList.toggle("l_news2");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem3");
+    newsLink.classList.toggle("l_news3");
+    });
+  </script>
+
+<script src="https://cdn.botpress.cloud/webchat/v0/inject.js"></script>
+
+<script>
+    window.botpressWebChat.init({
+          "composerPlaceholder": "Chat with DATADESK",
+          "botConversationDescription": "MARWADI UNIVERSITY",
+          "botId": "1d19aa0e-a450-4176-88d8-c52cbd256286",
+          "hostUrl": "https://cdn.botpress.cloud/webchat/v0",
+          "messagingUrl": "https://messaging.botpress.cloud",
+          "clientId": "1d19aa0e-a450-4176-88d8-c52cbd256286",
+          "botName": "DATADESK",
+          "enableConversationDeletion": true,
+          "containerWidth": "100%25",
+          "layoutWidth": "100%25",
+          "userData": {name: "Jack Black"},
+          "stylesheet":"https://webchat-styler-css.botpress.app/prod/code/01b55689-38aa-4aad-b634-a71518a08776/v36090/style.css",
+          "avatarUrl":"https://lh3.googleusercontent.com/a/ACg8ocIH0uZuVcNhTIVl5qOuBOLLDImSpzY9fVJdNKDPMwOcvkxuQxNmhsP0_wniZSaVfgviY0JRhBHKLm4Uay9-h4rTeg=s360-c-no",
+          "useSessionStorage":true,
+          "enablePersistHistory":false
+        });
+
+        // Opens up the Chatbot by default
+        // This lets users start chatting with the Chatbot without needing to click any buttons or menus.
+        window.botpressWebChat.onEvent(
+          function () {
+            window.botpressWebChat.sendEvent({ type: "show" });
+          },
+          ["LIFECYCLE.LOADED"]
+        );
+</script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Additional styling for the News section */
+  .news-section {
+    background-color: #121212;
+    /* Dark background */
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .news-section h2 {
+    margin-bottom: 40px;
+    color: #64b5f6;
+    /* Accent color */
+    font-size: 36px;
+    text-transform: uppercase;
+  }
+
+  .article {
+    background-color: #212121;
+    /* Dark background */
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .article:hover {
+    transform: translateY(-5px);
+  }
+
+  .article h3 {
+    color: #64b5f6;
+    /* Accent color */
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+
+  .article p {
+    color: #ccc;
+    /* Text color */
+    line-height: 1.6;
+  }
+
+  .view-more {
+    color: #64b5f6;
+    /* Accent color */
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .view-more:hover {
+    text-decoration: underline;
+  }
+
+  .full-content {
+    display: none;
+  }
+
+  /* Additional styling for the contact info */
+  .contact-info {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: slideInUp 1s ease;
+    /* Slide in animation */
+  }
+
+  .contact-info-item {
+    flex: 1;
+    margin: 20px;
+    padding: 30px;
+    background-color: #212121;
+    /* Dark background */
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .contact-info-item:hover {
+    transform: translateY(-5px);
+  }
+
+  .contact-info-item h3 {
+    color: #64b5f6;
+    /* Accent color */
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+
+  .contact-info-item p {
+    color: #ccc;
+    /* Text color */
+    line-height: 1.6;
+  }
+
+  /* Styling for icons */
+  .contact-info-item i {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #64b5f6;
+  }
+
+  /* Keyframe animations */
+  @keyframes slideInUp {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }

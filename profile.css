@@ -1,0 +1,141 @@
+.userDetails {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0);
+  margin-top: -20px;
+  margin-left: 10px;
+  margin-right: -11px;
+  width: 206px;
+  text-decoration: none;
+  transition: all 0.3s;
+  color: white;
+  border: 1px solid rgb(255, 255, 255);
+  border-right: transparent;
+  border-left: transparent;
+  transition: all 0.3s ease-in-out;
+  float: right;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.userDetails:hover {
+  color: black;
+  transition: all 0.3s ease-in-out;
+  background-color:#C0C0C070;
+  border: 1px solid white;
+  border-right: transparent;
+  border-left: transparent;
+
+}
+
+#myLinkLoggedOut:hover{
+    color: rgb(255, 255, 255);
+    transition: all 0.3s;
+    background-color: #C0C0C070;
+    border: 1px solid white;
+    border-right: transparent;
+    border-left: transparent;
+}
+
+#p_profile{
+  position: relative;
+  color:rgb(255, 255, 255);
+  float:left; 
+  width:150px;
+  font-family: sans-serif;
+  left: 12px;
+}
+
+img{
+  position: relative;
+  float: right;
+  border-radius:50%;
+  margin:8px;
+  top:1.5px;
+}
+
+.li_a_1 {
+  float: right;
+  color: white;
+  padding: 11px 30px;
+  text-decoration: none;
+  color: white;
+  text-decoration: none;
+  border: 0px rgba(0, 0, 0, 0);
+}
+
+.custom-icon::before {
+  position: absolute;
+  display: inline-block;
+  font-size: 18px;
+  color: white;
+  margin-left: 125px;
+  margin-top: 17px;
+}
+
+.custom-icon1::before {
+  position: absolute;
+  display: inline-block;
+  font-size: 18px;
+  color: white;
+  margin-left: 105px;
+  margin-top: 17px;
+}
+
+.custom-icon2::before {
+  position: absolute;
+  display: inline-block;
+  font-size: 18px;
+  color: white;
+  margin-left: 144px;
+  margin-top: 17px;
+}
+
+#p_iconUP {
+  float: right;
+  color: white;
+  position: relative;
+  right: 85px;
+  top: 1.5px;
+}
+
+#p_iconDP {
+  float: right;
+  color: white;
+  position: relative;
+  right: 90px;
+  top: 1.5px;
+}
+
+#p_iconLO {
+  float: right;
+  color: white;
+  position: relative;
+  right: 136px;
+  top: 1.5px;
+}
+
+#p_iconCP {
+  float: right;
+  color: white;
+  position: relative;
+  right: 52px;
+  top: 1.5px;
+}
+  
+#profileButton{
+  height: 51px;
+}
+
+#delButton{
+  height: 51px;
+}
+
+#myButton{
+  height: 51px;
+  border-bottom: 2px solid white;
+}
+
+#passButton{
+  height: 51px;
+  border-bottom: 2px solid white;
+}

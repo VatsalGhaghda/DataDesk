@@ -1,0 +1,130 @@
+* {
+    font-family:'Montserrat', sans-serif;
+    background-size: cover;
+    text-decoration: solid;
+  }
+  
+  .nav_list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff00;
+    margin-left: -9px;
+    margin-top: -15px;
+    margin-bottom: 15px;
+    margin-right: 15px;
+  }
+  
+  .li_a {
+    position: relative;
+    float: right;
+    text-decoration: none;
+    transition: all 0.3s;
+    color: white;
+    border: 1px solid transparent;
+    border-right: none;
+    border-left: none;
+  }
+
+  .l_news{
+    position: relative;
+    float: right;
+    left: 247.5px;
+    text-decoration: none;
+    transition: all 0.3s;
+    color: white;
+  }
+
+  .l_news1{
+    position: relative;
+    float: right;
+    left: 247.5px;
+    text-decoration: none;
+    transition: all 0.3s;
+    color: white;
+  }
+  
+  .l_news2{
+    position: relative;
+    float: right;
+    left: 247.5px;
+    text-decoration: none;
+    transition: all 0.3s;
+    color: white;
+  }
+
+  .l_news3{
+    position: relative;
+    float: right;
+    left: 247.5px;
+    text-decoration: none;
+    transition: all 0.3s;
+    color: white;
+  }
+  
+  .li_hover :hover {
+    color: rgb(255, 255, 255);
+    border: 1px solid white;
+    border-right: transparent;
+    border-left: transparent;
+    transition: all 0.3s;
+    transform: translateY(5px);
+  }
+  
+  h5{
+    color: white;
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    margin-left: 35px;
+  }
+  .all_a {
+    padding: 15px 30px;
+    margin-top: -8px;
+    text-transform: uppercase;
+  }
+  
+  .btn-get-started.scrollto.all_a{
+    margin: 140px;
+    margin-top: 10px;
+    margin-left: 20px;
+  }
+  
+  /* Style for the dropdown menu */
+  .dropdown_menu {
+    display: none;
+  position: relative;
+  float: right;
+  left: 246px;
+  top:42.5px
+}
+
+/* Style for the dropdown menu items */
+.dropdown_menu li {
+  height: 51.2px;
+  width: 206px;
+  list-style: none;
+  text-align: center;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0);
+  text-decoration: none;
+  transition: all 0.3s;
+  color: white;
+  border: 1px solid rgb(255, 255, 255);
+  border-right: 1px solid rgba(255, 0, 0, 0);
+  border-left: 1px solid rgba(255, 0, 0, 0);
+}
+
+/* Style for the dropdown menu links */
+.dropdown_menu a {
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown_menu li:hover {
+  transition: all 0.3s;
+  background-color: #C0C0C070;
+  border: 1px solid rgb(255, 255, 255);
+  border-right: 1px solid rgba(255, 255, 255, 0);
+  border-left: 1px solid rgba(255, 255, 255, 0);
+}

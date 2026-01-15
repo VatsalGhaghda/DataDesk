@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="login&signup.css">
+    <title>After Login</title>
+</head>
+<body background="mountains-8314422_1920.png">
+    <img src="logobg.png" width="200px" height="200px" align="right">
+    <section id="login-window">
+        <h1>SIGN UP </h1><br>
+        <form id="login" action="login.html">
+            <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">FIRST NAME:</p>
+            <input type="text" placeholder="Enter Your First Name" class="form-signup" autocomplete="off" id="fname" required><br><br>
+            <p style="color: white; text-align: left; padding-left: 10px; font-weight: bold;">LAST NAME:</p>
+            <input type="text" placeholder="Enter Your Last Name" class="form-signup" autocomplete="off" id="lname" required>
+            <a><button class="login-btn" id="log_btn">SUBMIT</button></a>
+            <p class="form-footer"><a href="login.html"><p class="form-footer">Back</p></a></p>
+        </form>
+    </section>
+    
+    <script src="login&signup.js"></script>
+    <script src="./after_login.js" defer type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="sweetalert2.all.min.js"></script>
+</body>
+</html>

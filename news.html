@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News - Datadesk</title>
+  <link href="news.css" rel="stylesheet">
+  <link href="nav.css" rel="stylesheet">
+  <link href="profile.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+   
+</head>
+
+<body>
+  <ul class="nav_list">
+
+    <li>
+        <a href="#" id="myLink" class="li_a_1">
+          <div class="userDetails"></div>
+        </a>
+
+        <!-- Dropdown menu added below userDetails link -->
+        <ul class="dropdown_menu" id="dropdownMenu">
+            <li>
+                <a href="#" id="profileButton">
+                    <i class="bi bi-person custom-icon"></i>
+                    <b><p id="p_iconUP">Update Profile</b></p>
+                </a>
+            </li>
+            <li>
+                <a href="#" id="delButton">
+                    <i class="bi bi-person-dash custom-icon"></i>
+                    <b><p id="p_iconDP">Delete Profile</b></p>
+                </a>
+            </li>
+            <li>
+              <a href="#" id="passButton">
+                  <i class="bi bi-person-gear custom-icon2" id="icon"></i>
+                  <b><p id="p_iconCP">Change Password</b></p>
+              </a>
+          </li>
+          <li>
+            <a href="#" id="myButton">
+                <i class="bi bi-box-arrow-right custom-icon1" id="icon"></i>
+                <b><p id="p_iconLO">Logout</b></p>
+            </a>
+          </li>
+        </ul>
+        <!-- End of dropdown menu -->
+        <a href="./login.html" id="myLinkLoggedOut" class="li_a all_a" style="display:none">
+          Login/SignUp
+        </a>
+      </li>
+  <li id="newsListItem" class="li_hover"><a href="./contact_us.html" class="li_a all_a">contact us</a></li>
+  <li id="newsListItem1" class="li_hover"><a href="./about.html" class="li_a all_a">About</a></li>
+      <li id="newsListItem2" class="li_hover"><a href="./home.html"class="li_a all_a">Home</a></li>
+  <h5>Datadesk</h5>
+</ul>
+
+  <section id="hero" class="d-flex align-items-center" style="display:none">
+      <a href="#" class="btn-get-started scrollto all_a" id="tryDataDesk" style="display:none">Try DATADESK</a>
+      <a href="login.html" class="btn-get-started scrollto all_a" id="loginSignUp">Login/SignUp</a>
+  </section>
+
+  <br><br><br>
+  <div class="container">
+
+    <div class="section news-section">
+      <h2>Latest News</h2>
+
+      <div class="article" id="bn1">
+        <h3>DataDesk Revolutionizes Information Access at Marwadi University</h3>
+        <p>DataDesk, the innovative AI-powered system, is transforming how information is accessed and utilized within Marwadi University. By providing tailored responses and seamless integration with diverse data sources, DataDesk enhances academic and administrative efficiency.</p>
+        <p class="full-content">DataDesk, an innovative AI-powered system, transforms information access and utilization within Marwadi University by providing tailored responses and seamless integration with diverse data sources, enhancing academic and administrative efficiency. Its advanced machine learning capabilities empower users to make efficient, data-driven decisions while streamlining access to critical data across the university's information ecosystem, benefiting stakeholders and aligning with the institution's mission of educational and research excellence.</p>
+        <span class="view-more" onclick="toggleContent(this)">View More</span>
+      </div>
+
+      <div class="article" id="bn2">
+        <h3>DataDesk Unveiled at Marwadi University</h3>
+        <p>An innovative diagram illustrates DataDesk's pioneering integration with these data sources and its user interface, highlighting its pivotal role within the university's information ecosystem. With advanced machine learning capabilities, DataDesk promises precise, well-tailored responses, transforming information retrieval and facilitating data-driven decisions.</p>
+        <p class="full-content">This user-friendly chatbot represents a significant advancement, facilitating data-driven decisions for students, faculty, and administrators alike. Marwadi University anticipates significant enhancements in academic and administrative efficiency, setting a new standard for technological innovation in education.</p>
+        <span class="view-more" onclick="toggleContent(this)">View More</span>
+      </div>
+
+      <div class="article" id="bn3">
+        <h3>DataDesk Redefines User Experience at Marwadi University</h3>
+        <p>Students, who make up a large part of our users, have varying levels of technical skills and academic backgrounds. They mainly use DataDesk to find course information and details about admissions, showing how widely they use the system.</p>
+        <p class="full-content"> Hosted on a cloud-based infrastructure, the core system, powered by the Botpress module, ensures seamless performance, facilitating an unparalleled user experience tailored to the unique needs of Marwadi University's dynamic ecosystem.</p>
+        <span class="view-more" onclick="toggleContent(this)">View More</span>
+      </div>
+
+      <div class="article" id="bn4">
+        <h3>DataDesk's Innovative Triumph</h3>
+        <p>DataDesk, despite facing hardware resource limitations on the Cloud system, ensures optimal performance through efficient resource allocation for knowledge embedding and answer generation. It strategically navigates API dependencies, minimizing disruptions to service delivery by incorporating contingency measures and adaptive design approaches</p>
+        <p class="full-content">DataDesk places a strong emphasis on security, following industry-standard protocols to protect user data and ensure privacy. Its dedication to compliance highlights its commitment to maintaining user confidentiality and data integrity. Overall, DataDesk's innovative design and solid implementation strategies establish it as a leading solution in the field of AI-powered systems, creating new standards for efficiency, reliability, and security.</p>
+        <span class="view-more" onclick="toggleContent(this)">View More</span>
+      </div>
+
+      <div class="article" id="bn5">
+        <h3>DataDesk Presents Enhanced Communication Interfaces</h3>
+        <p>DataDesk introduces user-friendly communication features, making it easier for users to interact. Integrated with email and passwords, it offers a user-friendly interface. This simplifies the user experience and enhances accessibility.</p>
+        <p class="full-content">Using advanced technology, DataDesk ensures swift communication with Botpress's APIs, enabling real-time access to vital information. Upholding stringent security standards, DataDesk employs industry-standard protocols like HTTP/HTTPS and SMTP, ensuring safe data exchange. These advancements underscore DataDesk's commitment to revolutionizing user experience in AI-powered systems.  
+        </p>
+        <span class="view-more" onclick="toggleContent(this)">View More</span>
+      </div>
+    </div>
+    <script>
+      function toggleContent(element) {
+        var content = element.previousElementSibling;
+        content.classList.toggle('full-content');
+        if (element.innerText === 'View More') {
+          element.innerText = 'View Less';
+        } else {
+          element.innerText = 'View More';
+        }
+      }
+
+      function toggleMenu() {
+        var menu = document.querySelector('.navbar-menu');
+        menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+      }
+    </script>
+
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.5.1/firebase-firestore-compat.js"></script>
+    
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="sweetalert2.all.min.js"></script>
+
+  <script src="./contact_us.js" defer type="module"></script>
+  <script src="login&signup.js"></script>
+  <script src="./main.js" defer type="module"></script>
+  <script src="./email_login.js" defer type="module"></script>
+
+  <script>
+    // JavaScript to handle the dropdown menu on click
+    document.getElementById("myLink").addEventListener("click", function() {
+      var dropdownMenu = document.getElementById("dropdownMenu");
+      dropdownMenu.style.display = (dropdownMenu.style.display === "block") ? "none" : "block";
+
+      // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem");
+    newsLink.classList.toggle("l_news");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem1");
+    newsLink.classList.toggle("l_news1");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem2");
+    newsLink.classList.toggle("l_news2");
+
+    // Toggle the 'l_news' class on the News link
+    var newsLink = document.getElementById("newsListItem3");
+    newsLink.classList.toggle("l_news3");
+    });
+  </script>
+</body>
+
+</html>
